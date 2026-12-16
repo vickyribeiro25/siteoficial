@@ -1,10 +1,18 @@
-# Vicky | V82 — publicação GitHub Pages
+# Vicky Reis | Portfólio e Mídia Kit
 
-1. Envie o conteúdo desta pasta (não o ZIP inteiro) à raiz de publicação do repositório. Ative GitHub Pages na branch/pasta escolhida.
-2. O site funciona inicialmente com os dados originais V80. O GitHub Pages não executa PHP.
-3. Instale o pacote PHP V82 na hospedagem, com HTTPS, conforme o LEIA-ME do outro pacote.
-4. Edite `metrics-config.js`: substitua a string vazia pela URL HTTPS real da API (`https://SEU-DOMINIO/api/metrics.php`). Faça commit. A API é pública, somente leitura, sem credenciais.
-5. Vitória acessa `https://SEU-DOMINIO/admin/` no servidor PHP, cria a conta e publica o fechamento. O site do GitHub consulta a API quando aberto ou recarregado.
-6. Não envie chaves, `setup.json`, `admin.json`, `history.json`, `attempts.json` ou arquivos de sessão ao GitHub.
+Pacote consolidado para GitHub Pages com integração direta ao Supabase.
 
-Se a hospedagem PHP servir o site diretamente, não é necessário GitHub Pages: o pacote PHP já inclui a versão pública e consulta a API no mesmo domínio.
+## Publicação
+1. Extraia este ZIP. Não envie o ZIP ao GitHub.
+2. Abra https://github.com/vickyribeiro25/siteoficial/upload/main
+3. Envie todos os itens extraídos diretamente à raiz, preservando a pasta admin. O arquivo index.html deve ficar na raiz, com 10.411.539 bytes. Não crie um arquivo vazio nem renomeie o arquivo extraído.
+4. Confirme em Commit changes. Em Settings > Pages, mantenha a configuração existente (branch main, raiz, se for a configuração em uso) e o domínio vickyreis.com.br.
+5. Confira a publicação em https://github.com/vickyribeiro25/siteoficial/actions e abra https://vickyreis.com.br/.
+
+## Administração
+Acesse https://vickyreis.com.br/admin/ (ou use o parâmetro ?admin=1 na página pública). Utilize a conta já autorizada no Supabase. Valide a leitura pública e o fluxo de atualização mensal antes de considerar o site homologado.
+
+## Arquitetura
+O index e o painel consultam diretamente o mesmo projeto Supabase, tabela mediakit_monthly. O painel usa autenticação e verificação da autorização em mediakit_admins. Nenhum servidor PHP é necessário para esta versão. A chave publishable é pública; mantenha as políticas de acesso do Supabase habilitadas. Não publique senhas, tokens privados ou chaves service_role.
+
+Os arquivos antigos Vitoria_V82_GitHub_Pages.zip, metrics-config.js e nojekyll (sem ponto) não são necessários para esta versão. Não é preciso apagá-los para publicar. A estrutura deste pacote preserva o HTML recuperado sem alterações, o painel e os arquivos visuais originais. A publicação e os testes autenticados são etapas posteriores.
