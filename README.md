@@ -1,12 +1,12 @@
-# Vicky Reis | Portfólio e Mídia Kit · V86
+# Vicky Reis | Portfólio e Mídia Kit · V86.2
 
-Pacote candidato à publicação. Base funcional V85.6: HTML público, painel administrativo, artes e metadados preservados integralmente. Nenhum texto visível do site foi alterado nesta consolidação.
+Pacote candidato à publicação. Base funcional V86: revisão exclusiva das URLs internas. Textos visíveis, conteúdos dos cases, artes, indicadores e metadados preservados.
 
 ## Publicação no GitHub Pages
 
 1. Extraia o ZIP. Não envie o ZIP em si nem uma pasta externa que contenha todos os itens.
 2. Abra https://github.com/vickyribeiro25/siteoficial/upload/main e envie o conteúdo extraído diretamente à raiz, preservando a pasta `admin`.
-3. Não renomeie `index.html`: o arquivo público deve ter exatamente 10.420.689 bytes. O arquivo `admin/index.html` deve ter 19.659 bytes. Confira também a presença de `.nojekyll` (com ponto) e `CNAME`. Se o upload pelo navegador omitir `.nojekyll`, crie esse arquivo vazio separadamente na raiz.
+3. Não renomeie `index.html`: o arquivo público deve ter exatamente 10.421.677 bytes. O arquivo `admin/index.html` deve ter 19.649 bytes. Confira também a presença de `.nojekyll` (com ponto) e `CNAME`. Se o upload pelo navegador omitir `.nojekyll`, crie esse arquivo vazio separadamente na raiz.
 4. Clique em Commit changes. Em Settings > Pages, mantenha `main` e `/ (root)`, se já configurados, e o domínio `vickyreis.com.br`. Não altere o DNS sem evidência de problema.
 5. Confira o workflow em https://github.com/vickyribeiro25/siteoficial/actions e teste https://vickyreis.com.br/ em janela anônima.
 
@@ -29,8 +29,27 @@ O site e o painel utilizam o mesmo projeto Supabase. O site lê a tabela `mediak
 
 Checklist de produção: início e navegação; oito cases, imagens, vídeos e miniaturas; mídia kit Instagram/TikTok e os 19 indicadores; contato; login, edição, publicação e leitura pública do fechamento (sem alterar dados reais apenas para testar); capa de compartilhamento; HTTPS; desktop e mobile; desempenho online. Verifique os links externos. Os testes locais da V85.6 não substituem esse aceite. Em caso de regressão, restaure o commit anterior pelo histórico do GitHub. Preserve o domínio e o banco.
 
-## Integridade da V86
+## Integridade da V86.2
 
-SHA-256 de `index.html`: c30191dad1c9f5931f410a87b806e02ae142b4cb4c6ea8a399307f6c72725187
+SHA-256 de `index.html`: bdd7ca33fbf12250f66b84f46714bbced5708d2339b9b80fe383a6532f12f399
 
-SHA-256 de `admin/index.html`: e73cf51c41bacc5bb6960b60fae1a0a5de144d7c5c9da09c33d0e993034ae099
+SHA-256 de `admin/index.html`: 272e040fa026ea3359237f850eb0c31057962a10409b6739e0d89194774bff51
+
+## URLs públicas
+
+A navegação usa fragmentos de URL (hash) para funcionar no GitHub Pages sem regras de servidor. Os cases agora têm nomes legíveis. Links numéricos anteriores continuam funcionando e são normalizados automaticamente. O painel usa `/admin/`; o endereço legado `/?admin=1` redireciona ao painel.
+
+- https://vickyreis.com.br/#case/chikas-cabelon
+- https://vickyreis.com.br/#case/chikas-conteudo-regular
+- https://vickyreis.com.br/#case/alegrinho-para-colorir
+- https://vickyreis.com.br/#case/drogaria-araujo
+- https://vickyreis.com.br/#case/cemig-sim
+- https://vickyreis.com.br/#case/sicoob-credicom
+- https://vickyreis.com.br/#case/saudali-da-sorte
+- https://vickyreis.com.br/#case/sebrae-supernova
+
+APIs em estudo (não conectadas): https://developers.facebook.com/docs/insights/references/ e https://business-api.tiktok.com/portal/docs/accounts-api-overview/v1.3.
+
+
+## V86.3 | Cupons
+Ajuste localizado na seção Achados & cupons: texto introdutório e alinhamento responsivo da grade com o cupom selecionado. Seis códigos e comportamento de cópia preservados. Base V86.2. Nenhuma API nova instalada.
